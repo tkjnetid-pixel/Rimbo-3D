@@ -1,0 +1,6 @@
+{
+  "name": "Rimbo 3D",
+  "description": "Game platformer 3D bergaya klasik dengan karakter petualang Bimo, 50 pilihan model jalan, 50 level menantang, dan 4 mode lokasi: Hutan, Pegunungan, Salju, serta Gabungan. Dioptimalkan untuk Android dan desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

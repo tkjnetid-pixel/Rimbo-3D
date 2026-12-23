@@ -1,0 +1,11 @@
+{
+  "name": "Rimbo 3D",
+  "short_name": "Rimbo 3D",
+  "description": "Game platformer 3D dengan 50 model jalan, 50 level, dan 4 mode lokasi.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#183128",
+  "theme_color": "#1e3a2f",
+  "lang": "id"
+}
